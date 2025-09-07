@@ -1,0 +1,4 @@
+ollama~=0.5.3
+pydantic_settings~=2.10.1
+tqdm~=4.67.1
+youtube_transcript_api~=1.2.2
